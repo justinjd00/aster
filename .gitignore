@@ -1,0 +1,15 @@
+/target
+**/*.rs.bk
+*.pdb
+
+notes/
+/notes
+
+determinism*.png
+*-gallery/
+/scratch
+/tmp
+
+.DS_Store
+Thumbs.db
+.env

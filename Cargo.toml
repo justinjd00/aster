@@ -1,0 +1,28 @@
+[package]
+name = "aster"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+license = "MIT"
+description = "Turn any text into the one image that belongs to it"
+repository = "https://github.com/justinjd00/aster"
+homepage = "https://github.com/justinjd00/aster"
+readme = "README.md"
+keywords = ["generative-art", "attractor", "chaos", "fractal", "cli"]
+categories = ["command-line-utilities", "multimedia::images"]
+authors = ["justinjd00 <justinjd00@gmail.com>"]
+
+[dependencies]
+anyhow = "1.0.104"
+blake3 = "1.8.6"
+clap = { version = "4.6.6", features = ["derive"] }
+image = { version = "0.25.10", default-features = false, features = ["png"] }
+indicatif = "0.18.6"
+rayon = "1.12.0"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
