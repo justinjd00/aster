@@ -13,7 +13,7 @@ aster "Anna & Leo, 14.02.2026"
   <img src="gallery/04.png" width="24%" />
 </p>
 
-Every text has exactly one image. Not chosen at random — derived. Run it again next
+Every text has exactly one image. Not chosen at random derived. Run it again next
 year on another machine and you get the same picture back.
 
 ## The idea
@@ -27,7 +27,7 @@ y' = sin(c·x) − cos(d·y)
 
 Drop a point somewhere and apply the rule two hundred million times. The point never
 lands in the same place twice, yet it never escapes either. It is trapped inside a
-shape that you cannot read off the formula — you can only find it by letting the point
+shape that you cannot read off the formula you can only find it by letting the point
 run and counting where it has been. Bright means often visited.
 
 That shape is called a *strange attractor*. It is not drawn, it is discovered. And the
@@ -37,7 +37,7 @@ four numbers `a, b, c, d` come from the hash of your text.
 
 Most parameter choices are ugly: the point escapes to infinity, or collapses onto a
 single dot, or smears into a featureless cloud. So aster does not just pick numbers and
-render them — it **searches for beauty**, and measures it:
+render them it **searches for beauty**, and measures it:
 
 | Test | What it asks | Rejects |
 |---|---|---|
@@ -82,7 +82,7 @@ aster --list-palettes
 
 Two hundred million points is not something you draw one at a time. Each point adds its
 weight to a shared density buffer through bilinear splatting, so an eight megapixel canvas
-receives roughly 800 million atomic additions — spread across every core with
+receives roughly 800 million atomic additions spread across every core with
 [rayon](https://github.com/rayon-rs/rayon).
 
 Turning that buffer into an image is where most attractor renderers stop being pretty.
@@ -105,7 +105,7 @@ are allowed to differ in the last bit between operating systems, and a chaotic s
 amplifies exactly that kind of difference. The attractor found is the same, the shape is
 the same, the individual grains of light are not. Hashing, PRNG and search are all
 implemented without platform-dependent floating point, so the *choice* of attractor is
-stable — only the final rendering carries the noise.
+stable only the final rendering carries the noise.
 
 ## Build
 
