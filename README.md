@@ -3,7 +3,7 @@
 Turn any text into the one image that belongs to it.
 
 ```
-aster "Anna & Justin, 14.02.2026"
+aster "Anna & Leo, 14.02.2026"
 ```
 
 <p align="center">
